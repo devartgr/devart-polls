@@ -4,7 +4,7 @@ Polls and surveys for Joomla 6, designed for production websites that need anony
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.3.3-orange)
+![Release](https://img.shields.io/badge/Version-1.3.4-orange)
 ![License](https://img.shields.io/badge/License-GPLv3%2B-red)
 
 ---
@@ -24,6 +24,19 @@ It supports two product modes:
 Question types are limited to **single choice** and **multiple choice**.
 
 The extension is built for Joomla 6, PHP 8.3+, Full Page Cache, and Cloudflare-friendly frontend behaviour.
+
+---
+
+## Version 1.3.4
+
+Vote JSON headers (`application/json` + `no-store`), scalar guards for
+public `id[]` / `poll_id[]`, and menu poll fallback via
+`MenuItem::getParams()`. Safe update from 1.3.3. See `CHANGELOG.md`.
+
+### Requirements
+
+- Joomla 6.0+
+- PHP 8.3+
 
 ---
 
@@ -657,7 +670,7 @@ removing votes.
 
 Latest release:
 
-`pkg_devartpolls_v1.3.0.zip`
+`pkg_devartpolls_v1.3.4.zip`
 
 GitHub releases:
 
@@ -665,11 +678,11 @@ https://github.com/devartgr/devart-polls/releases
 
 Direct download:
 
-https://github.com/devartgr/devart-polls/releases/download/v1.3.0/pkg_devartpolls_v1.3.0.zip
+https://github.com/devartgr/devart-polls/releases/download/v1.3.4/pkg_devartpolls_v1.3.4.zip
 
 SHA-256:
 
-`8ffa3f6705c50a209a5a7224584623868072b8b6ba5b8f000664e33c4415e3d6`
+`099e269e170df04109e67ca39a353b43ec50fe479ddcc7a0775f94332b565e8c`
 
 ---
 
